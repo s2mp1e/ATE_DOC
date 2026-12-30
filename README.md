@@ -6,7 +6,7 @@
 
 | 你想找什么 | 从哪里开始 |
 |---|---|
-| 某个模块的原理和测试方法 | [30.areas 体系化知识库](<30.areas/PMIC/_index.md>)（PMIC / MCU / AEC-Q100） |
+| 某个模块的原理和测试方法 | [30.areas 体系化知识库](<30.areas/PMIC/_index.md>)（PMIC / MCU / AEC-Q100 / 接口协议） |
 | PMIC 的 FT 或 Trim 细节 | [PMIC/PMIC知识库](<PMIC/PMIC知识库/FT测试知识库/_index.md>) |
 | 现场问题、平台限制、排查经验 | [40.debug 调试经验库](<40.debug/_index.md>) |
 | 车规可靠性与认证 | [AEC-Q100](<30.areas/AEC-Q100/_index.md>) |
@@ -39,6 +39,13 @@
 - [06_BurnIn与筛片](<30.areas/AEC-Q100/06_BurnIn与筛片.md>)
 - [07_ATE量产车规测试](<30.areas/AEC-Q100/07_ATE量产车规测试.md>)
 - [08_车规认证流程](<30.areas/AEC-Q100/08_车规认证流程.md>)
+
+### 接口协议（[总览](<30.areas/接口协议/_index.md>)）
+
+- [SPMI 协议详解](<30.areas/接口协议/SPMI_协议详解.md>) — MIPI SPMI 帧结构与命令集，PMIC 寄存器/DVS/Trim 通道
+- [I2C 协议详解](<30.areas/接口协议/I2C_协议详解.md>) — 开漏上拉、时钟拉伸、仲裁、SMBus
+- [SPI 协议详解](<30.areas/接口协议/SPI_协议详解.md>) — CPOL/CPHA 四模式、菊花链、Quad SPI
+- [JTAG 协议详解](<30.areas/接口协议/JTAG_协议详解.md>) — TAP 状态机、边界扫描、BSDL
 
 ## 2. PMIC 深度资料 `PMIC/PMIC知识库/`
 
