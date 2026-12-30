@@ -21,6 +21,7 @@ created: 2026-07-17
 |------|------|
 | [[30.areas/PMIC/Analog_Core/Bandgap_原理与测试\|Bandgap 原理与测试]] | 带隙基准原理、关键参数、ATE 测试 |
 | [[30.areas/PMIC/Analog_Core/Oscillator_原理与测试\|Oscillator 原理与测试]] | 振荡器原理、RC OSC、Trim、ATE 测试 |
+| [[30.areas/PMIC/Analog_Core/模拟核心_原理详解\|模拟核心_原理详解]] | 模拟核心原理详解（Bandgap 推导/IREF/振荡器/POR） |
 
 ---
 

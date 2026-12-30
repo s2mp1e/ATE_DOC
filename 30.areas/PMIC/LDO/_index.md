@@ -18,6 +18,7 @@ created: 2026-07-17
 | 页面 | 内容 |
 |------|------|
 | [[30.areas/PMIC/LDO/LDO_原理与测试\|LDO 原理与测试]] | LDO 工作原理、关键参数、ATE 测试方法 |
+| [[30.areas/PMIC/LDO/LDO_原理详解\|LDO_原理详解]] | LDO 原理详解（环路/PSRR/噪声/稳定性/ATE 要点） |
 
 ---
 

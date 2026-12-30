@@ -18,6 +18,7 @@ created: 2026-07-17
 | 页面 | 内容 |
 |------|------|
 | [[30.areas/PMIC/ChargePump/ChargePump_原理与测试\|Charge Pump 原理与测试]] | 工作原理、常见架构、ATE 测试方法 |
+| [[30.areas/PMIC/ChargePump/ChargePump_原理详解\|ChargePump_原理详解]] | 电荷泵原理详解（变比模式/等效阻抗/ATE 要点） |
 
 ---
 

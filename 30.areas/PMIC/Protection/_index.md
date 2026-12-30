@@ -51,3 +51,7 @@ created: 2026-07-17
 
 - [[30.areas/PMIC/Buck/Buck_测试项目总览|Buck 测试项目总览]] — Buck 的保护测试项
 - [[30.areas/PMIC/Common/ATE测试基础|ATE 测试基础]]
+
+## 原理详解
+
+- [[30.areas/PMIC/Protection/保护电路_原理详解|保护电路_原理详解]] — OCP 策略/OVP/UVLO/OTP/消隐与重试/ATE 要点

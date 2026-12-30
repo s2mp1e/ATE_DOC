@@ -19,6 +19,7 @@ created: 2026-07-17
 | 页面 | 内容 |
 |------|------|
 | [[30.areas/PMIC/Charger/Charger_原理与测试\|Charger 原理与测试]] | 充电原理、充电曲线、ATE 测试方法 |
+| [[30.areas/PMIC/Charger/Charger_原理详解\|Charger_原理详解]] | Charger 原理详解（充电曲线/power path/JEITA/ATE 要点） |
 
 ---
 

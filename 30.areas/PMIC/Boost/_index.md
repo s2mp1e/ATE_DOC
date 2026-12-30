@@ -19,6 +19,7 @@ created: 2026-07-17
 | 页面 | 内容 |
 |------|------|
 | [[30.areas/PMIC/Boost/Boost_基本原理与测试\|Boost 基本原理与测试]] | Boost 工作原理、关键参数、测试方法 |
+| [[30.areas/PMIC/Boost/Boost_原理详解\|Boost_原理详解]] | Boost 原理详解（RHPZ/真关断/短路保护/ATE 要点） |
 
 ---
 

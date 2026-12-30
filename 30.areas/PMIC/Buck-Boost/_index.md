@@ -18,6 +18,7 @@ created: 2026-07-17
 | 页面 | 内容 |
 |------|------|
 | [[30.areas/PMIC/Buck-Boost/Buck-Boost_原理与测试\|Buck-Boost 原理与测试]] | Buck-Boost 工作原理、4-Switch 架构、测试方法 |
+| [[30.areas/PMIC/Buck-Boost/Buck-Boost_原理详解\|Buck-Boost_原理详解]] | Buck-Boost 原理详解（四开关模式切换/拓扑对比/ATE 要点） |
 
 ---
 
