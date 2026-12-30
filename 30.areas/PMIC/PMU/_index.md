@@ -61,3 +61,7 @@ VIN_USB ─────┤──────┤  │I2C   │←→ Host        
 - [[30.areas/PMIC/Protection/_index|Protection]]
 - [[30.areas/PMIC/Power_Sequencer/_index|Power Sequencer]]
 - [[30.areas/PMIC/Thermal/_index|Thermal]]
+
+## 原理详解
+
+- [[30.areas/PMIC/PMU/其他模块_原理详解|其他模块_原理详解]] — Sequencer/LoadSwitch/LED Driver/Thermal/PMU 电源树

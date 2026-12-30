@@ -20,6 +20,7 @@ created: 2026-07-17
 | [[30.areas/PMIC/Buck/Buck_基本原理\|Buck 基本原理]] | Buck 工作原理、架构对比 (同步/异步、COT/PWM/PSM) |
 | [[30.areas/PMIC/Buck/Buck_Ton与ACT_TIME测试\|Ton 与 ACT TIME 测试]] | 基于实际案例的 Ton 和 ACT TIME 详细测试方法 |
 | [[30.areas/PMIC/Buck/Buck_测试项目总览\|Buck 测试项目总览]] | 完整的 Buck ATE 测试项目清单 |
+| [[30.areas/PMIC/Buck/Buck_原理详解\|Buck_原理详解]] | Buck 原理详解（控制模式/损耗/多相 2+0·1+1/ATE 要点） |
 
 ---
 
