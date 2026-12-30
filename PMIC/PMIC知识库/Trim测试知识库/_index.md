@@ -6,7 +6,6 @@ tags:
   - knowledge-base
   - trim
   - calibration
-  - index
 created: 2026-07-24
 aliases:
   - PMIC 修调索引
@@ -307,7 +306,7 @@ flowchart LR
 |------|------|
 | [[../Trim.md|Trim.md — 修调总览]] | PMIC 各模块修调项的完整清单与简要说明 |
 | [[../FT.md|FT.md — 最终测试总览]] | PMIC 各模块 FT 测试项的完整清单与简要说明 |
-| [[../FT测试知识库/_index_.md|FT 测试知识库（原理与方法）]] | 各模块 FT 测试原理与测试方法的详细知识库 |
+| [[../FT测试知识库/_index.md|FT 测试知识库（原理与方法）]] | 各模块 FT 测试原理与测试方法的详细知识库 |
 
 ### 各模块详细修调文档
 

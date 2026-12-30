@@ -1,9 +1,9 @@
 ---
 title: "Buck 电流检测斜率与偏置修调"
 tags:
-  - PMIC/Buck
-  - PMIC/Trim
-  - ATE调试/量测
+  - pmic/buck
+  - pmic/trim
+  - ate调试/量测
 ---
 
 # Buck 电流检测斜率与偏置修调

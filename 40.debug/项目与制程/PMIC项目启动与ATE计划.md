@@ -1,8 +1,8 @@
 ---
 title: "PMIC 项目启动与 ATE 计划"
 tags:
-  - ATE项目
-  - PMIC
+  - ate项目
+  - pmic
 ---
 
 # PMIC 项目启动与 ATE 计划

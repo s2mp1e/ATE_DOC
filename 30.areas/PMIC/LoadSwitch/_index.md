@@ -3,7 +3,6 @@ title: "Load Switch 知识库"
 tags:
   - pmic
   - load-switch
-  - index
 created: 2026-07-17
 ---
 

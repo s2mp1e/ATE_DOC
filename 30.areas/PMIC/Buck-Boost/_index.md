@@ -3,7 +3,6 @@ title: "Buck-Boost 知识库"
 tags:
   - pmic
   - buck-boost
-  - index
 created: 2026-07-17
 ---
 

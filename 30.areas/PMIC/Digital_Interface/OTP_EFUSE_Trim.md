@@ -5,7 +5,6 @@ tags:
   - otp
   - efuse
   - trim
-  - ate
 created: 2026-07-17
 ---
 

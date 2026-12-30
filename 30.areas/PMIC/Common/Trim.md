@@ -3,7 +3,6 @@ title: "PMIC Trim 完整指南"
 tags:
   - pmic
   - trim
-  - ate
   - reference
 created: 2026-07-18
 ---

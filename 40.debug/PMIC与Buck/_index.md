@@ -1,8 +1,8 @@
 ---
 title: "PMIC 与 Buck 调试专题"
 tags:
-  - PMIC
-  - Buck
+  - pmic
+  - buck
   - 专题索引
 ---
 

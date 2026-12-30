@@ -6,7 +6,6 @@ tags:
   - power
   - por
   - bod
-  - ate
 created: 2026-07-18
 ---
 

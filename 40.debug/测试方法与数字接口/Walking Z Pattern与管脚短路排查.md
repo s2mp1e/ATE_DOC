@@ -1,8 +1,8 @@
 ---
 title: "Walking Z Pattern 与管脚短路排查"
 tags:
-  - ATE测试方法/OS
-  - Pattern
+  - ate测试方法/os
+  - pattern
 ---
 
 # Walking Z Pattern 与管脚短路排查

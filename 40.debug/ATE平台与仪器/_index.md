@@ -1,7 +1,7 @@
 ---
 title: "ATE 平台与仪器"
 tags:
-  - ATE调试
+  - ate调试
   - 仪器索引
 ---
 

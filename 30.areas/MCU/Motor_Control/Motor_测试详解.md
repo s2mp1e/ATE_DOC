@@ -5,7 +5,6 @@ tags:
   - motor
   - bldc
   - pwm
-  - ate
 created: 2026-07-18
 ---
 

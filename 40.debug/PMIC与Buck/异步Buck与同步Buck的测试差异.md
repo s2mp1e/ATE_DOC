@@ -1,8 +1,8 @@
 ---
 title: "异步 Buck 与同步 Buck 的测试差异"
 tags:
-  - PMIC/Buck
-  - ATE调试/电源
+  - pmic/buck
+  - ate调试/电源
 ---
 
 # 异步 Buck 与同步 Buck 的测试差异

@@ -5,7 +5,6 @@ tags:
   - memory
   - flash
   - sram
-  - index
 created: 2026-07-18
 ---
 

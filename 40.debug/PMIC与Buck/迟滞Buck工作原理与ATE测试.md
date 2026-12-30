@@ -1,8 +1,8 @@
 ---
 title: "迟滞 Buck 工作原理与 ATE 测试"
 tags:
-  - PMIC/Buck
-  - ATE调试/控制环路
+  - pmic/buck
+  - ate调试/控制环路
 ---
 
 # 迟滞 Buck 工作原理与 ATE 测试

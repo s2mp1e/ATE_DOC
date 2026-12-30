@@ -7,7 +7,7 @@
 | 你想找什么 | 从哪里开始 |
 |---|---|
 | 某个模块的原理和测试方法 | [30.areas 体系化知识库](<30.areas/PMIC/_index.md>)（PMIC / MCU / AEC-Q100） |
-| PMIC 的 FT 或 Trim 细节 | [PMIC/PMIC知识库](<PMIC/PMIC知识库/FT测试知识库/_index_.md>) |
+| PMIC 的 FT 或 Trim 细节 | [PMIC/PMIC知识库](<PMIC/PMIC知识库/FT测试知识库/_index.md>) |
 | 现场问题、平台限制、排查经验 | [40.debug 调试经验库](<40.debug/_index.md>) |
 | 车规可靠性与认证 | [AEC-Q100](<30.areas/AEC-Q100/_index.md>) |
 
@@ -44,7 +44,7 @@
 
 篇数不多但内容最深，专注 FT 与 Trim 的模块级细节。与 `30.areas/PMIC` 的关系是：那里看原理与方法总览，这里查 FT / Trim 的具体做法。
 
-### FT 测试知识库（[索引](<PMIC/PMIC知识库/FT测试知识库/_index_.md>)）
+### FT 测试知识库（[索引](<PMIC/PMIC知识库/FT测试知识库/_index.md>)）
 
 - [01_系统测试项](<PMIC/PMIC知识库/FT测试知识库/01_系统测试项.md>)
 - [02_基准FT测试](<PMIC/PMIC知识库/FT测试知识库/02_基准FT测试.md>)
@@ -57,7 +57,7 @@
 - [09_HKADC_XOADC](<PMIC/PMIC知识库/FT测试知识库/09_HKADC_XOADC.md>)
 - [10_其他模块](<PMIC/PMIC知识库/FT测试知识库/10_其他模块.md>)
 
-### Trim 测试知识库（[索引](<PMIC/PMIC知识库/Trim测试知识库/_index_.md>)）
+### Trim 测试知识库（[索引](<PMIC/PMIC知识库/Trim测试知识库/_index.md>)）
 
 - [01_基准与参考源修调](<PMIC/PMIC知识库/Trim测试知识库/01_基准与参考源修调.md>)
 - [02_BuckBoost变换器修调](<PMIC/PMIC知识库/Trim测试知识库/02_BuckBoost变换器修调.md>)
@@ -82,7 +82,7 @@
 | 位置 | 定位 | 什么时候看 |
 |---|---|---|
 | [30.areas/PMIC](<30.areas/PMIC/_index.md>) | 原理与测试方法总览 | 学模块、查测试项目 |
-| [PMIC/PMIC知识库](<PMIC/PMIC知识库/FT测试知识库/_index_.md>) | FT / Trim 模块级深度细节 | 做 FT、定 Trim 方案 |
+| [PMIC/PMIC知识库](<PMIC/PMIC知识库/FT测试知识库/_index.md>) | FT / Trim 模块级深度细节 | 做 FT、定 Trim 方案 |
 | [40.debug/PMIC与Buck](<40.debug/PMIC与Buck/_index.md>) | 现场调试与排查经验 | 遇到异常现象时 |
 
 ## 维护约定（建议）
@@ -91,3 +91,5 @@
 - 新增现场经验放 `40.debug/<分类>/`；独立案例用 `40.debug/模板/` 的模板，并更新分类索引。
 - 临时剪藏整理后移入对应分类，不要长期留在根目录。
 - 本文件只做总入口，不复制各分类索引的细节；结构变化时同步更新这里的链接。
+- 标签规则：全小写、英文用连字符分隔（如 `buck-boost`、`final-test`），层级标签用 `/`（如 `ate调试/波形`）；不要用 `index`、`ate` 这类无区分度的标签；同一概念只保留一个写法。
+- 索引文件统一命名为 `_index.md`。

@@ -1,8 +1,8 @@
 ---
 title: "Buck 开关频率采样与混叠排查"
 tags:
-  - PMIC/Buck
-  - ATE调试/量测
+  - pmic/buck
+  - ate调试/量测
 ---
 
 # Buck 开关频率采样与混叠排查

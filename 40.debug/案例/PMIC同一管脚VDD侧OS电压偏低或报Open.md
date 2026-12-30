@@ -1,8 +1,8 @@
 ---
 title: "PMIC 同一管脚 VDD 侧 OS 电压偏低或报 Open"
 tags:
-  - ATE调试/OS
-  - PMIC/管脚测试
+  - ate调试/os
+  - pmic/管脚测试
 status: 调查中
 ---
 

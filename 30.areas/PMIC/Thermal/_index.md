@@ -3,7 +3,6 @@ title: "Thermal Management 知识库"
 tags:
   - pmic
   - thermal
-  - index
 created: 2026-07-17
 ---
 

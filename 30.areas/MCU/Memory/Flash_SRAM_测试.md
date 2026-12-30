@@ -5,7 +5,6 @@ tags:
   - memory
   - flash
   - sram
-  - ate
 created: 2026-07-18
 ---
 

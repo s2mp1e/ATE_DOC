@@ -1,8 +1,8 @@
 ---
 title: "V93000：DPS 电流 Clamp H 与 Clamp L 选择"
 tags:
-  - ATE调试/电源
-  - V93000/Clamp
+  - ate调试/电源
+  - v93000/clamp
 status: 待核实
 ---
 

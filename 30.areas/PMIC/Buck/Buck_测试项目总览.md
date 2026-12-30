@@ -3,7 +3,6 @@ title: "Buck 测试项目总览"
 tags:
   - pmic
   - buck
-  - ate
   - test-items
 created: 2026-07-17
 ---

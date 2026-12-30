@@ -1,9 +1,9 @@
 ---
 title: "Function OS 有源负载与 PPMU 测试对比"
 tags:
-  - ATE测试方法/OS
-  - PPMU
-  - Pattern
+  - ate测试方法/os
+  - ppmu
+  - pattern
 ---
 
 # Function OS 有源负载与 PPMU 测试对比

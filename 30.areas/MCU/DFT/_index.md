@@ -5,7 +5,6 @@ tags:
   - dft
   - scan
   - bist
-  - index
 created: 2026-07-18
 ---
 

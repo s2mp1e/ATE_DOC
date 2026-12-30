@@ -5,7 +5,6 @@ tags:
   - usb
   - can
   - lin
-  - ate
 created: 2026-07-18
 ---
 

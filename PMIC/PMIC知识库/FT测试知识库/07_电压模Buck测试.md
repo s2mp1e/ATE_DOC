@@ -2,16 +2,16 @@
 title: 电压模Buck测试 — PMIC 电压模式降压变换器 FT 测试（含多相）
 description: PMIC 电压模式降压变换器（Voltage-Mode Buck Converter）FT 阶段各项测试的原理、方法、条件与判定标准，覆盖单相及多相配置
 tags:
-  - PMIC
-  - FT
-  - Final-Test
-  - Voltage-Mode-Buck
-  - Multiphase
-  - Loadline
-  - ECO
-  - COT
-  - EA-Clamp
-  - TSENSOR
+  - pmic
+  - ft
+  - final-test
+  - voltage-mode-buck
+  - multiphase
+  - loadline
+  - eco
+  - cot
+  - ea-clamp
+  - tsensor
 created: 2026-07-24
 aliases:
   - 电压模Buck FT测试
@@ -1219,7 +1219,7 @@ if peak_to_peak(samples_after_ramp) > RINGING_LIMIT:
 | [[../Trim.md\|Trim.md — 修调总览]] | 多相Buck 各修调项的说明 |
 | [[05_多相Buck变换器修调.md\|多相Buck变换器修调]] | 多相电压模Buck CP 修调原理 |
 | [[06_迟滞Buck测试.md\|迟滞Buck测试]] | 迟滞Buck FT 测试的对照参考 |
-| [[_index_.md\|FT 测试知识库索引]] | FT 测试知识库总索引 |
+| [[_index.md\|FT 测试知识库索引]] | FT 测试知识库总索引 |
 
 ---
 

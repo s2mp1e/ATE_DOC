@@ -5,7 +5,6 @@ tags:
   - analog
   - bandgap
   - principle
-  - ate
 created: 2026-07-17
 ---
 

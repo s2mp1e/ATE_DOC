@@ -2,14 +2,14 @@
 title: 迟滞Buck测试 — PMIC 迟滞型降压变换器 FT 测试
 description: PMIC 迟滞型降压变换器（Hysteretic Buck Converter）FT 阶段各项测试的原理、方法、条件与判定标准
 tags:
-  - PMIC
-  - FT
-  - Final-Test
-  - Hysteretic-Buck
-  - DMD
-  - OVP
-  - SCP
-  - DCM
+  - pmic
+  - ft
+  - final-test
+  - hysteretic-buck
+  - dmd
+  - ovp
+  - scp
+  - dcm
 created: 2026-07-24
 aliases:
   - 迟滞Buck FT测试

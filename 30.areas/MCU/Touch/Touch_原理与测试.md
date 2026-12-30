@@ -4,7 +4,6 @@ tags:
   - mcu
   - touch
   - capacitive
-  - ate
 created: 2026-07-18
 ---
 

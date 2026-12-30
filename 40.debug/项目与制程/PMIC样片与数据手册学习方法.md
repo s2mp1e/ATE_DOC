@@ -1,7 +1,7 @@
 ---
 title: "PMIC 样片与数据手册学习方法"
 tags:
-  - PMIC
+  - pmic
   - 学习资源
 ---
 

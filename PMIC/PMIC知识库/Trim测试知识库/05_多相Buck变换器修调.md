@@ -1,6 +1,6 @@
 ---
 title: 多相Buck变换器修调
-tags: [PMIC, Buck, Multiphase, Trim, Calibration]
+tags: [pmic, buck, multiphase, trim, calibration]
 author: ATE Team
 ---
 

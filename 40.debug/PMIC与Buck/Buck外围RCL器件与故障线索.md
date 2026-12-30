@@ -1,8 +1,8 @@
 ---
 title: "Buck 外围 RCL 器件与故障线索"
 tags:
-  - PMIC/Buck
-  - ATE调试/电源
+  - pmic/buck
+  - ate调试/电源
 ---
 
 # Buck 外围 RCL 器件与故障线索

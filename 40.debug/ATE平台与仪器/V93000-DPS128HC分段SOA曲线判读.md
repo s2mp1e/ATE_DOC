@@ -1,8 +1,8 @@
 ---
 title: "V93000：DPS128HC 分段 SOA 曲线判读"
 tags:
-  - ATE调试/电源
-  - V93000/SOA
+  - ate调试/电源
+  - v93000/soa
 status: 待核实
 ---
 

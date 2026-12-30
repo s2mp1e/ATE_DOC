@@ -4,7 +4,6 @@ tags:
   - mcu
   - dac
   - analog
-  - ate
 created: 2026-07-18
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "ATE 无效 Pin 参数的错误处理与 Fail Fast"
 tags:
-  - ATE开发
+  - ate开发
   - 调试/错误处理
 ---
 

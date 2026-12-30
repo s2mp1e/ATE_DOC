@@ -1,8 +1,8 @@
 ---
 title: "迟滞 Buck 与多相 Buck 的测试关注点"
 tags:
-  - PMIC/Buck
-  - ATE调试/架构
+  - pmic/buck
+  - ate调试/架构
 ---
 
 # 迟滞 Buck 与多相 Buck 的测试关注点

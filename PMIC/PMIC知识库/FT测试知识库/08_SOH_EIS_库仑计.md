@@ -675,7 +675,7 @@ Battery ───┬─────────┤ Shunt    ├─────�
 
 - [[../FT.md|FT.md — FT 测试总览]] — PMIC FT 测试完整清单
 - [[../Trim.md|Trim.md — 修调总览]] — PMIC 修调项说明
-- [[../PMIC知识库/_index_.md|PMIC 修调知识库]] — 修调原理与流程
+- [[../PMIC知识库/_index.md|PMIC 修调知识库]] — 修调原理与流程
 - IEEE 1188-1996: IEEE Recommended Practice for Maintenance, Testing, and Replacement of Valve-Regulated Lead-Acid (VRLA) Batteries
 - _Electrochemical Impedance Spectroscopy_ - Mark E. Orazem, Bernard Tribollet
 - Battery Management Systems: Design by Modelling - H.J. Bergveld

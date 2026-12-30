@@ -2,8 +2,6 @@
 title: "MCU 知识库"
 tags:
   - mcu
-  - ate
-  - index
 created: 2026-07-18
 ---
 

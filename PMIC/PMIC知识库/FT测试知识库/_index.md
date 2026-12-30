@@ -6,7 +6,6 @@ tags:
   - knowledge-base
   - ft
   - final-test
-  - index
 created: 2026-07-24
 aliases:
   - PMIC FT测试索引
@@ -17,7 +16,7 @@ aliases:
 
 > **本知识库系统整理了 PMIC 各模块在 FT (Final Test) 阶段的测试原理与测试方法，涵盖从系统级测试到各子模块（LDO、Buck、Buck-Boost、ADC 等）的详细测试方案。**
 >
-> 与 [[PMIC/PMIC知识库/Trim测试知识库/_index_|PMIC 修调知识库（侧重 CP Trim 原理）]] 互补，本知识库聚焦于 **封装后 FT 阶段的功能验证与参数测试**。
+> 与 [[PMIC/PMIC知识库/Trim测试知识库/_index|PMIC 修调知识库（侧重 CP Trim 原理）]] 互补，本知识库聚焦于 **封装后 FT 阶段的功能验证与参数测试**。
 
 ---
 
@@ -154,7 +153,7 @@ Force Lo ————→ 接触电阻 →
 |------|------|
 | [[../FT.md|FT.md — FT 测试总览]] | PMIC 各模块 FT 测试项的完整清单 |
 | [[../Trim.md|Trim.md — 修调总览]] | PMIC 各模块修调项说明 |
-| [[../_index_.md|PMIC 修调知识库]] | 详细的 CP Trim 原理与流程 |
+| [[../_index.md|PMIC 修调知识库]] | 详细的 CP Trim 原理与流程 |
 | [[../../ATE/ATE测试基础.md|ATE 测试基础]] | ATE 测试平台与编程基础 |
 
 ---

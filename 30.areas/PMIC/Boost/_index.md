@@ -4,7 +4,6 @@ tags:
   - pmic
   - boost
   - dcdc
-  - index
 created: 2026-07-17
 ---
 

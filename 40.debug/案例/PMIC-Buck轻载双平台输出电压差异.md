@@ -1,8 +1,8 @@
 ---
 title: "PMIC：Buck 轻载双平台输出电压差异"
 tags:
-  - ATE调试/平台相关性
-  - PMIC/Buck
+  - ate调试/平台相关性
+  - pmic/buck
 status: 调查中
 ---
 

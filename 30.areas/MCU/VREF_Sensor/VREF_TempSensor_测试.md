@@ -6,7 +6,6 @@ tags:
   - bandgap
   - sensor
   - temp
-  - ate
 created: 2026-07-18
 ---
 

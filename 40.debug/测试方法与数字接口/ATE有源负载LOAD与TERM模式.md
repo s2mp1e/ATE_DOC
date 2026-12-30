@@ -1,8 +1,8 @@
 ---
 title: "ATE 有源负载 LOAD 与 TERM 模式"
 tags:
-  - ATE调试/负载
-  - ATE测试方法
+  - ate调试/负载
+  - ate测试方法
 ---
 
 # ATE 有源负载 LOAD 与 TERM 模式

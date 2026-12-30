@@ -2,7 +2,6 @@
 title: "ATE 测试基础"
 tags:
   - pmic
-  - ate
   - fundamentals
 created: 2026-07-17
 ---

@@ -1,7 +1,7 @@
 ---
 title: "ATE / PMIC 现场调试案例"
 tags:
-  - ATE调试
+  - ate调试
   - 案例索引
 ---
 

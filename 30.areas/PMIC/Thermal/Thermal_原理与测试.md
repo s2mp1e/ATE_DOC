@@ -4,7 +4,6 @@ tags:
   - pmic
   - thermal
   - otp
-  - ate
 created: 2026-07-17
 ---
 

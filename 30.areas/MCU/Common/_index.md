@@ -2,9 +2,7 @@
 title: "MCU 通用测试方法知识库"
 tags:
   - mcu
-  - ate
   - common
-  - index
 created: 2026-07-18
 ---
 

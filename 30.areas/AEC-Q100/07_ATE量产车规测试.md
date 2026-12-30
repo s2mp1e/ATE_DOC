@@ -3,7 +3,6 @@ title: "ATE 量产车规测试"
 tags:
   - automotive
   - aec-q100
-  - ate
   - production
 created: 2026-07-18
 ---

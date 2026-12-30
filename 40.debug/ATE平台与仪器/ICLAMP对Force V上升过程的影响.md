@@ -1,8 +1,8 @@
 ---
 title: "ICLAMP 对 Force V 上升过程的影响"
 tags:
-  - ATE调试/电源
-  - PPMU
+  - ate调试/电源
+  - ppmu
 ---
 
 # ICLAMP 对 Force V 上升过程的影响

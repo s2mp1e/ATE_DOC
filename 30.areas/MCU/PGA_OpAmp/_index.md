@@ -6,7 +6,6 @@ tags:
   - opamp
   - comparator
   - analog
-  - index
 created: 2026-07-18
 ---
 
