@@ -10,6 +10,7 @@
 | PMIC 的 FT 或 Trim 细节 | [PMIC/PMIC知识库](<PMIC/PMIC知识库/FT测试知识库/_index.md>) |
 | 现场问题、平台限制、排查经验 | [40.debug 调试经验库](<40.debug/_index.md>) |
 | 车规可靠性与认证 | [AEC-Q100](<30.areas/AEC-Q100/_index.md>) |
+| Loadboard 硬件设计 | [Loadboard](<30.areas/Loadboard/_index.md>) |
 
 > 说明：具体 API、数值和限值应以对应设备手册、项目代码及受控规格为准。
 
@@ -39,6 +40,10 @@
 - [06_BurnIn与筛片](<30.areas/AEC-Q100/06_BurnIn与筛片.md>)
 - [07_ATE量产车规测试](<30.areas/AEC-Q100/07_ATE量产车规测试.md>)
 - [08_车规认证流程](<30.areas/AEC-Q100/08_车规认证流程.md>)
+
+### Loadboard 硬件设计（[总览](<30.areas/Loadboard/_index.md>)）
+
+- [Loadboard 概览与电源路径设计](<30.areas/Loadboard/Loadboard_概览与电源路径设计.md>) — 压降预算、远程采样、去耦布局、地平面
 
 ## 2. PMIC 深度资料 `PMIC/PMIC知识库/`
 
