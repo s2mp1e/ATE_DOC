@@ -6,7 +6,6 @@ tags:
   - opamp
   - comparator
   - analog
-  - ate
 created: 2026-07-18
 ---
 

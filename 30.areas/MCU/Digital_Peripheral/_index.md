@@ -7,7 +7,6 @@ tags:
   - spi
   - i2c
   - timer
-  - index
 created: 2026-07-18
 ---
 

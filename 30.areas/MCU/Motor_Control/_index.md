@@ -5,7 +5,6 @@ tags:
   - motor
   - bldc
   - pwm
-  - index
 created: 2026-07-18
 ---
 

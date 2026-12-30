@@ -5,7 +5,6 @@ tags:
   - analog
   - bandgap
   - oscillator
-  - index
 created: 2026-07-17
 ---
 

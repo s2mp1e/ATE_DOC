@@ -5,7 +5,6 @@ tags:
   - digital
   - i2c
   - spi
-  - index
 created: 2026-07-17
 ---
 

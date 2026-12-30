@@ -1,7 +1,7 @@
 ---
 title: "PC Wafer 与 FAB 制程监控流程"
 tags:
-  - FAB制造
+  - fab制造
   - 工艺监控
 ---
 

@@ -4,7 +4,6 @@ tags:
   - pmic
   - pmu
   - system
-  - index
 created: 2026-07-17
 ---
 

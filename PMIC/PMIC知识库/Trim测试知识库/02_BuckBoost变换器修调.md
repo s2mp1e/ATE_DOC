@@ -1,7 +1,7 @@
 ---
 title: Buck-Boost 变换器修调知识库
 author: ATE Team
-tags: [PMIC, Buck-Boost, Trim, Calibration, DMD, TON, TOFF, EA Clamp, Comparator]
+tags: [pmic, buck-boost, trim, calibration, dmd, ton, toff, ea-clamp, comparator]
 description: PMIC Buck-Boost 变换器所有修调项的原理、测试方法及注意事项
 ---
 

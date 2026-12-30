@@ -1,8 +1,8 @@
 ---
 title: "eFuse 直接回读与影子寄存器回读"
 tags:
-  - PMIC/Trim
-  - ATE调试/数字
+  - pmic/trim
+  - ate调试/数字
 ---
 
 # eFuse 直接回读与影子寄存器回读

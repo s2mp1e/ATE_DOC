@@ -1,8 +1,8 @@
 ---
 title: "SPI 与 SPMI 接口测试差异"
 tags:
-  - PMIC/数字接口
-  - ATE测试方法
+  - pmic/数字接口
+  - ate测试方法
 ---
 
 # SPI 与 SPMI 接口测试差异

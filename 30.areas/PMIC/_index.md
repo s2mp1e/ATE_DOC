@@ -2,8 +2,6 @@
 title: "PMIC 知识库"
 tags:
   - pmic
-  - ate
-  - index
 created: 2026-07-17
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "Buck 输入输出电容与纹波排查"
 tags:
-  - PMIC/Buck
-  - ATE调试/波形
+  - pmic/buck
+  - ate调试/波形
 ---
 
 # Buck 输入输出电容与纹波排查

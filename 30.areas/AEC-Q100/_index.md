@@ -4,7 +4,6 @@ tags:
   - automotive
   - aec-q100
   - reliability
-  - index
 created: 2026-07-18
 ---
 

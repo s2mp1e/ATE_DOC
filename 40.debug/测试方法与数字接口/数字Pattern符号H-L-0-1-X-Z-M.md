@@ -1,8 +1,8 @@
 ---
 title: "数字 Pattern 符号 H、L、0、1、X、Z、M"
 tags:
-  - ATE测试方法/数字
-  - Pattern
+  - ate测试方法/数字
+  - pattern
 ---
 
 # 数字 Pattern 符号 H、L、0、1、X、Z、M

@@ -2,9 +2,7 @@
 title: "通用测试方法知识库"
 tags:
   - pmic
-  - ate
   - common
-  - index
 created: 2026-07-17
 ---
 

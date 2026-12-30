@@ -1175,7 +1175,7 @@ Buck-Boost 变换器 FT 测试涵盖了从启动特性到保护功能、从输�
 > - 开关电源纹波测量技术 (Ripple Measurement Techniques)
 >
 > **相关文档**：
-> - [[_index_.md|FT 测试知识库索引]]
+> - [[_index.md|FT 测试知识库索引]]
 > - [[04_时钟测试.md|时钟测试]]（开关频率相关）
 > - [[../../PMIC知识库/02_BuckBoost变换器修调.md|Buck-Boost 变换器修调]]
 >

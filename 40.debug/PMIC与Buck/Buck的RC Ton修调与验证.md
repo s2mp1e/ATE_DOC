@@ -1,9 +1,9 @@
 ---
 title: "Buck 的 RC Ton 修调与验证"
 tags:
-  - PMIC/Buck
-  - PMIC/Trim
-  - ATE调试/时序
+  - pmic/buck
+  - pmic/trim
+  - ate调试/时序
 ---
 
 # Buck 的 RC Ton 修调与验证

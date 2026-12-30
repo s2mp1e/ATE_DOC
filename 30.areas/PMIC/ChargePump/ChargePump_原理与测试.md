@@ -4,7 +4,6 @@ tags:
   - pmic
   - charge-pump
   - principle
-  - ate
 created: 2026-07-17
 ---
 

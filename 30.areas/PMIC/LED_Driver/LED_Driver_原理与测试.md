@@ -5,7 +5,6 @@ tags:
   - led
   - driver
   - principle
-  - ate
 created: 2026-07-17
 ---
 

@@ -2,7 +2,6 @@
 title: "MCU ATE 测试基础"
 tags:
   - mcu
-  - ate
   - fundamentals
 created: 2026-07-18
 ---

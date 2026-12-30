@@ -1,8 +1,8 @@
 ---
 title: "ATE 电源：FVMI 工作点与功率曲线限制"
 tags:
-  - ATE调试/电源
-  - ATE调试/FVMI
+  - ate调试/电源
+  - ate调试/fvmi
 status: 待核实
 ---
 

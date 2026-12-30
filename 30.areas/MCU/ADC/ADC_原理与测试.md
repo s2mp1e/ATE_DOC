@@ -4,7 +4,6 @@ tags:
   - mcu
   - adc
   - analog
-  - ate
 created: 2026-07-18
 ---
 

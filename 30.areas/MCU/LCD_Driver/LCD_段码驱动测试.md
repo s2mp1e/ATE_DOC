@@ -4,7 +4,6 @@ tags:
   - mcu
   - lcd
   - display
-  - ate
 created: 2026-07-18
 ---
 

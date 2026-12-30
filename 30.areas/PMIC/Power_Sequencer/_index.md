@@ -4,7 +4,6 @@ tags:
   - pmic
   - sequencer
   - power-seq
-  - index
 created: 2026-07-17
 ---
 

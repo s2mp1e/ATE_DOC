@@ -2,7 +2,7 @@
 title: 迟滞Buck变换器修调
 description: 迟滞Buck变换器（Hysteretic Buck Converter）各修调项的详细原理、测试方法与注意事项
 author: ATE Team
-tags: [PMIC, hysteretic-buck, trim, calibration, DMD, OCP, TON, feedback-resistor]
+tags: [pmic, hysteretic-buck, trim, calibration, dmd, ocp, ton, feedback-resistor]
 ---
 
 # 迟滞Buck变换器修调

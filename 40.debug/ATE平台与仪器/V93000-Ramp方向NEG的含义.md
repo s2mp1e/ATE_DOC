@@ -1,8 +1,8 @@
 ---
 title: "V93000：Ramp 方向 NEG 的含义"
 tags:
-  - ATE调试/Ramp
-  - V93000
+  - ate调试/ramp
+  - v93000
 status: 待核实
 ---
 

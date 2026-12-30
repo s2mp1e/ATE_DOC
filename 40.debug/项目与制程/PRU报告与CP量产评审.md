@@ -1,8 +1,8 @@
 ---
 title: "PRU 报告与 CP 量产评审"
 tags:
-  - ATE项目
-  - CP
+  - ate项目
+  - cp
   - 量产评审
 ---
 

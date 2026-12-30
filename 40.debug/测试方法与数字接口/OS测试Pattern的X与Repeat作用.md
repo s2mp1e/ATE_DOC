@@ -1,8 +1,8 @@
 ---
 title: "OS 测试 Pattern 的 X 与 Repeat 作用"
 tags:
-  - ATE测试方法/OS
-  - Pattern
+  - ate测试方法/os
+  - pattern
 ---
 
 # OS 测试 Pattern 的 X 与 Repeat 作用

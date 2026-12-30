@@ -5,7 +5,6 @@ tags:
   - boot
   - bootloader
   - isp
-  - ate
 created: 2026-07-18
 ---
 

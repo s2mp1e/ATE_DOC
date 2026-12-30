@@ -1,8 +1,8 @@
 ---
 title: "Buck Ton 与 ACT TIME 测试区别"
 tags:
-  - PMIC/Buck
-  - ATE调试/时序
+  - pmic/buck
+  - ate调试/时序
 ---
 
 # Buck Ton 与 ACT TIME 测试区别
